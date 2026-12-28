@@ -4,9 +4,19 @@ Dan Dare III: The Escape, Virgin Mastertronic, 1990, on the ZX Spectrum Next. Th
 
 Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+You need the original game as `Dan Dare III - The Escape.dsk`, the +3 disk of 62720 bytes. The program reads its map, pictures, texts and tunes from that file, and has none of them itself.
+
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The loading screen: Dan Dare, the Mekon and a rocket in front of a nebula"> <img src="docs/screenshots/fight.png" width="256" height="192" alt="Dan fires his strongest shot at the Mekon"> <img src="docs/screenshots/pad.png" width="256" height="192" alt="Dan stands on a pad under its lamp, and a bird comes at him">
 
-You need the original game as `Dan Dare III - The Escape.dsk`, the +3 disk of 62720 bytes. The program reads its map, pictures, texts and tunes from that file, and has none of them itself.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Dan Dare III: The Escape Enhancer](https://spun.nextbestnetwork.com/catalogue/nao50t). On a Next with SPUN:
+
+```
+.spun get nao50t
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/nao50t/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/dan_dare_iii_the_escape](https://www.stalepixels.com/dev/spooge/dan_dare_iii_the_escape/).
 
 ## Play
 
